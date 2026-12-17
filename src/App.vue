@@ -272,13 +272,20 @@ function domain(url: string) {
 	border-color: var(--accent);
 }
 
+/* Without `appearance: none` every browser draws its own arrow, height and corners (Safari
+   ignores the radius and padding). The arrow is ours instead; its stroke repeats --text-2,
+   because custom properties don't reach into a data URI. */
 .filter-select {
-	padding: 4px 12px;
+	appearance: none;
+	padding: 4px 32px 4px 12px;
 	border-radius: 16px;
 	font-size: 13px;
 	border: 1px solid var(--divider);
-	background: var(--bg-soft);
+	background: var(--bg-soft)
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6' fill='none' stroke='%23bbb' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E")
+		no-repeat right 12px center / 10px 6px;
 	color: var(--text-2);
+	font-family: inherit;
 	outline: none;
 	line-height: 1.4;
 	cursor: pointer;
@@ -289,6 +296,7 @@ function domain(url: string) {
 }
 
 .clear-btn {
+	font-family: inherit;
 	font-size: 13px;
 	/* Same line-height as the sibling controls: without it the button inherits the
 	   page's 24px and grows the bar, shifting the whole gallery down as it appears. */
