@@ -619,6 +619,7 @@
 #   https://plataforma.peru.mapbiomas.org (160 MB)
 #   https://plataforma.amazonia.mapbiomas.org (94 MB)
 #   https://plataforma.paraguay.mapbiomas.org (73 MB)
+#   https://plataforma.colombia.mapbiomas.org (31 MB)
 - title: 'MapBiomas Brasil'
   url: 'https://plataforma.mapbiomas.org'
   source: 'MapBiomas'
@@ -653,16 +654,6 @@
     - culture
     - interactive-map
     - leisure
-
-- title: 'Wikigeo'
-  url: 'https://wikigeo.org/'
-  source: 'Wikigeo'
-  country: 'International'
-  description: 'Community-edited interactive map for attaching wiki-style articles and knowledge to geographic coordinates worldwide'
-  image: wikigeo.png
-  tags:
-    - independent
-    - interactive-map
 
 - title: 'Interaktywna Mapa Powodzi'
   url: 'https://newsmap.pl/mapshare/2a6767258d5e9fc3e1c9ce62155bb77f/'
@@ -703,11 +694,13 @@
 #   https://freedom-transit.modeshift.com (United States, 57 MB)
 #   https://focsani-transport.telelink.city (Romania, 52 MB)
 #   https://sinaia-transport.com (Romania, 45 MB)
+#   https://bocsa-transport.telelink.city (Romania, 42 MB)
+#   https://portal.redrosetransit.com (United States, 30 MB)
 - title: 'Skopje Public Transport Planner'
   url: 'https://skopjebus.mk/en/app/planner/'
   source: 'Modeshift'
   country: 'North Macedonia'
-  description: 'Route planner and live map for public transport in Skopje. The same platform runs 16 other transit portals in Europe and the United States.'
+  description: 'Route planner and live map for public transport in Skopje. The same platform runs 18 other transit portals in Europe and the United States.'
   image: skopjebus.png
   tags:
     - commercial
@@ -774,7 +767,7 @@
     - interactive-map
 
 - title: 'Montreux Noël'
-  url: 'https://app.montreuxnoel.com/'
+  url: 'https://app.rivieranoel.com/'
   source: 'Montreux Noël'
   country: 'Switzerland'
   description: 'Interactive map of the stalls and venues of the Montreux Christmas Market'
@@ -1377,3 +1370,259 @@
   tags:
     - research
     - interactive-map
+
+- title: 'MeshCore Node Map'
+  url: 'https://map.meshcore.io/'
+  source: 'MeshCore'
+  country: 'International'
+  description: 'Live world map of nodes in the MeshCore off-grid radio network'
+  image: meshcore-node-map.png
+  tags:
+    - independent
+    - interactive-map
+    - live-data
+
+- title: 'NextSimFlight'
+  url: 'https://www.nextsimflight.com/vatsim-radar'
+  source: 'NextSimFlight'
+  country: 'International'
+  description: 'Flight planner for flight simulators, with a live radar of virtual air traffic on the VATSIM network'
+  image: nextsimflight.png
+  tags:
+    - independent
+    - leisure
+    - interactive-map
+    - live-data
+
+- title: 'INPN CarHab'
+  url: 'https://inpn.mnhn.fr/viewer-carto/CarHab#5/46.73/1.5'
+  source: 'Muséum national d’Histoire naturelle'
+  country: 'France'
+  description: 'Map of natural habitats in France, published by the national inventory of natural heritage'
+  image: inpn-carhab.png
+  tags:
+    - research
+    - interactive-map
+
+- title: 'Pocket Mappori'
+  url: 'https://pocket-mappori.github.io/'
+  source: 'Pocket Mappori'
+  country: 'China'
+  description: 'Game about exploring real streets, catching creatures and challenging gyms'
+  image: pocket-mappori.png
+  tags:
+    - independent
+    - game
+    - interactive-map
+
+- title: 'BTE Poland'
+  url: 'https://map.bte-poland.pl/'
+  source: 'BuildTheEarth Poland'
+  country: 'Poland'
+  description: 'Progress map of a community project that rebuilds Poland in Minecraft at 1:1 scale'
+  image: bte-poland.png
+  tags:
+    - independent
+    - game
+    - interactive-map
+
+- title: 'BikeCompanion'
+  url: 'https://bikecompanion.app/routes/fr/'
+  source: 'BikeCompanion'
+  country: 'France'
+  description: 'Cycling and mountain bike routes in France, with a route planner and GPS app'
+  image: bikecompanion.png
+  tags:
+    - commercial
+    - leisure
+    - interactive-map
+
+- title: 'Urbaneel'
+  url: 'https://urbaneel.com/'
+  source: 'Urbaneel'
+  country: 'Cyprus'
+  description: 'Public transport app with live buses, timetables and journey planning for Cyprus and Athens'
+  image: urbaneel.png
+  tags:
+    - commercial
+    - transport
+    - interactive-map
+    - live-data
+
+# The quiz itself runs on https://quiz.swr.de/kultcheck (6389 MB)
+- title: 'KultCheck'
+  url: 'https://www.swr.de/kultur/kultcheck-100.html'
+  source: 'SWR'
+  country: 'Germany'
+  description: 'Quiz about famous buildings and places, where players mark the right location on a world map'
+  image: swr-kultcheck.png
+  tags:
+    - journalism
+    - culture
+    - game
+    - interactive-map
+
+# Same site on other domains:
+#   https://nauticmap.org (831 MB)
+#   https://www.yachtmaster.dk (780 MB)
+#   https://nauticmap.se (34 MB)
+- title: 'NauticMap'
+  url: 'https://nauticmap.dk/public/index.php'
+  source: 'NauticMap'
+  country: 'Denmark'
+  description: 'Digital nautical chart with route planning and training tools for skippers'
+  image: nauticmap.png
+  tags:
+    - commercial
+    - leisure
+    - interactive-map
+
+# Same site in other languages:
+#   https://map.kimitoon.fi (457 MB)
+#   https://karta.kimitoon.fi (435 MB)
+- title: 'Kimitoön Activity Map'
+  url: 'https://kartta.kemionsaari.fi/'
+  source: 'Kimitoön'
+  country: 'Finland'
+  description: 'Map of outdoor activities, trails and tourist services in the Kimitoön archipelago'
+  image: kimitoon-activity-map.png
+  tags:
+    - leisure
+    - interactive-map
+
+# Older domain, redirects here:
+#   https://seatrax.app (697 MB)
+- title: 'Seatuation'
+  url: 'https://www.seatuation.app/'
+  source: 'Seatuation'
+  country: 'Denmark'
+  description: 'Live ship traffic on a nautical chart of Danish waters, the Oslofjord and the Baltic Sea'
+  image: seatuation.png
+  tags:
+    - independent
+    - transport
+    - interactive-map
+    - live-data
+
+# Same company on another domain:
+#   https://standortfinder.draussenwerber.de (37 MB)
+- title: 'WallDecaux Standortfinder'
+  url: 'https://standortfinder.walldecaux.de/'
+  source: 'WallDecaux'
+  country: 'Germany'
+  description: 'Finder for advertising sites in German cities, with prices and filters by area or transit line'
+  image: walldecaux-standortfinder.png
+  tags:
+    - commercial
+    - interactive-map
+
+- title: 'Zaytoon'
+  url: 'https://www.zaytoon.cc/map'
+  source: 'Zaytoon'
+  country: 'Netherlands'
+  description: 'Guide to halal restaurants, shops and mosques in the Netherlands'
+  image: zaytoon.png
+  tags:
+    - independent
+    - leisure
+    - interactive-map
+
+- title: 'NYC Water Map'
+  url: 'https://nycwatermap.com/'
+  source: 'NYC Water Map'
+  country: 'United States'
+  description: 'Map of New York City’s water and sewer infrastructure, including hydrants, catch basins and outfalls'
+  image: nyc-water-map.png
+  tags:
+    - independent
+    - data-visualisation
+    - interactive-map
+
+# vianovis touvia.maps portals. Other instances (they also use other basemaps):
+#   https://maps.kaufbeuren.de (672 MB)
+#   https://maps.ostallgaeu.de (462 MB)
+#   https://maps.amberg-sulzbach.de (365 MB)
+#   https://maps.nuernberger-land.de (196 MB)
+#   https://360grad.landkreis-kronach.de (116 MB)
+#   https://stadtplan.oberursel.de (91 MB)
+#   https://geoportal.landkreis-rosenheim.de (71 MB)
+#   https://maps.lra-ffb.de (59 MB)
+#   https://maps.bayern-international.de (55 MB)
+#   https://map.wirtschaftsraum-hassberge.de (41 MB)
+- title: 'GeoLokal Landkreis Mühldorf'
+  url: 'https://gis.lra-mue.de/'
+  source: 'Landkreis Mühldorf a. Inn'
+  country: 'Germany'
+  description: 'Geoportal of a Bavarian district with public services, planning, education and leisure. The same platform runs 10 other regional portals.'
+  image: landkreis-muehldorf.png
+  tags:
+    - interactive-map
+    - data-visualisation
+
+- title: 'Castor-Strecken'
+  url: 'https://castor.nirgendwo.info/'
+  source: 'nirgendwo.info'
+  country: 'Germany'
+  description: 'Map of routes and sightings of nuclear waste transports from Jülich to Ahaus'
+  image: castor-routes.png
+  tags:
+    - independent
+    - energy
+    - interactive-map
+
+- title: 'ProgDealer'
+  url: 'https://progdealer.com/'
+  source: 'ProgDealer'
+  country: 'International'
+  description: 'Worldwide map of progressive rock concerts, tours and festivals'
+  image: progdealer.png
+  tags:
+    - independent
+    - events
+    - culture
+    - interactive-map
+
+- title: 'Carteau'
+  url: 'https://carteau.app/'
+  source: 'Carteau'
+  country: 'International'
+  description: 'Crowdsourced, open-source collection of restaurant, café and bar menus'
+  image: carteau.png
+  tags:
+    - independent
+    - leisure
+    - interactive-map
+
+- title: 'Paul R. Williams: Architect for Living'
+  url: 'https://sites.lacma.org/paulrwilliams/highlights'
+  source: 'LACMA'
+  country: 'United States'
+  description: 'Online exhibition of the Los Angeles County Museum of Art that maps buildings by the architect Paul R. Williams'
+  image: lacma-paul-williams.png
+  tags:
+    - culture
+    - storytelling
+    - interactive-map
+
+- title: 'Kultūras karte'
+  url: 'https://kulturaskalendars.lv/kulturas-karte'
+  source: 'KUL.LV'
+  country: 'Latvia'
+  description: 'Map of cultural events and venues in Riga and across Latvia'
+  image: kul-lv.png
+  tags:
+    - culture
+    - events
+    - interactive-map
+
+- title: 'MonitorNY'
+  url: 'https://monitorny.crnet.app/'
+  source: 'MonitorNY'
+  country: 'United States'
+  description: 'Live map of traffic, road conditions, cameras and power outages in New York'
+  image: monitor-ny.png
+  tags:
+    - independent
+    - transport
+    - interactive-map
+    - live-data

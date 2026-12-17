@@ -2,7 +2,7 @@
 
 # VersaTiles Showcases
 
-A gallery of [119 projects using VersaTiles](https://versatiles.org/showcases/) that we are aware of, ranging from journalism and transit trackers to commercial platforms and research tools.
+A gallery of [139 projects using VersaTiles](https://versatiles.org/showcases/) that we are aware of, ranging from journalism and transit trackers to commercial platforms and research tools.
 
 Using VersaTiles in a public project? See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add it.
 
