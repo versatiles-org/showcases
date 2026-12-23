@@ -16,29 +16,15 @@ if (!response.ok) {
 
 const page = new Page(await response.text());
 
-// Same-page anchors (e.g. the skip link) must stay relative: `setBaseUrl` would
-// turn them into links to the home page, away from the current page.
-const fragmentLinks = page.$('[href^="#"]').toArray();
-const fragments = fragmentLinks.map((element) => page.$(element).attr('href')!);
-
-page.setBaseUrl(PAGE_URL);
-fragmentLinks.forEach((element, i) => page.$(element).attr('href', fragments[i]));
-
 page
-	.$('meta[property="og:image"], meta[name="twitter:image"]')
-	.attr('content', `${PAGE_URL}social.jpg`);
-page
-	.$('meta[property="og:image:alt"], meta[name="twitter:image:alt"]')
-	.attr('content', SOCIAL_IMAGE_ALT);
-
-page
-	.$('#github-link a')
-	.attr('href', 'https://github.com/versatiles-org/showcases/edit/main/showcases.yaml');
-page.$('main').removeClass('markdown-body').addClass('gallery');
-
-page.setContent(
-	'<div id="app"><!--app--></div><script type="module" src="/src/entry-client.ts"></script>',
-);
+	.setBaseUrl(PAGE_URL)
+	.setSocialImage(`${PAGE_URL}social.jpg`, SOCIAL_IMAGE_ALT)
+	.updateGithubLink('https://github.com/versatiles-org/showcases/edit/main/showcases.yaml')
+	.removeMainClass('markdown-body')
+	.addMainClass('gallery')
+	.setContent(
+		'<div id="app"><!--app--></div><script type="module" src="/src/entry-client.ts"></script>',
+	);
 
 writeFileSync(
 	'index.html',

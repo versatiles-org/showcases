@@ -44,7 +44,7 @@
 		"@types/js-yaml": "^4.0.9",
 		"@types/node": "^26.6.6",
 		"@vitejs/plugin-vue": "^6.0.10",
-		"cheerio_cms": "^1.1.0",
+		"cheerio_cms": "^2.0.0",
 		"eslint": "^10.14.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-vue": "^10.12.0",
