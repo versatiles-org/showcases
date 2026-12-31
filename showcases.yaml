@@ -1626,3 +1626,14 @@
     - transport
     - interactive-map
     - live-data
+
+- title: 'Biking Network'
+  url: 'https://biking.network/flyover/'
+  source: 'Biking Network'
+  country: 'International'
+  description: '3D flight over any cycling route from a GPX file, with aerial photos from VersaTiles for Germany, Portugal, Denmark, Finland and other countries'
+  image: biking-network.jpg
+  tags:
+    - independent
+    - leisure
+    - interactive-map
